@@ -1,0 +1,43 @@
+{
+  "kind": "collectionType",
+  "collectionName": "case_study_collections",
+  "info": {
+    "singularName": "case-study-collection",
+    "pluralName": "case-study-collections",
+    "displayName": "caseStudy.collection"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "headline": {
+      "type": "string"
+    },
+    "artwork": {
+      "type": "component",
+      "component": "global.global-gallery-item",
+      "repeatable": true
+    },
+    "information": {
+      "type": "component",
+      "component": "global.global-rich-section",
+      "repeatable": true
+    },
+    "stats": {
+      "type": "component",
+      "component": "global.global-stat",
+      "repeatable": true
+    }
+  }
+}

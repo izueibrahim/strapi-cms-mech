@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "services_collections",
+  "info": {
+    "singularName": "services-collection",
+    "pluralName": "services-collections",
+    "displayName": "servicesMech.collection"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "headline": {
+      "type": "string"
+    },
+    "subhealine": {
+      "type": "text"
+    },
+    "services": {
+      "type": "component",
+      "component": "global.global-rich-section",
+      "repeatable": true
+    }
+  }
+}

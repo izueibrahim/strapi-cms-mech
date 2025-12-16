@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_global_global_seos",
+  "info": {
+    "displayName": "global.seo"
+  },
+  "options": {},
+  "attributes": {
+    "metaTitle": {
+      "type": "string"
+    },
+    "metaDescription": {
+      "type": "text"
+    },
+    "metaImage": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "metaUrl": {
+      "type": "string"
+    },
+    "noindex": {
+      "type": "boolean"
+    }
+  },
+  "config": {}
+}

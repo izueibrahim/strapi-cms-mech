@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_global_global_badges",
+  "info": {
+    "displayName": "global.badge"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "issuer": {
+      "type": "string"
+    },
+    "year": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

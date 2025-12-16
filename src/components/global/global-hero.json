@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_global_global_heroes",
+  "info": {
+    "displayName": "global.hero"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "background": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "primaryCta": {
+      "type": "component",
+      "component": "global.global-cta",
+      "repeatable": true
+    },
+    "secondaryCta": {
+      "type": "component",
+      "component": "global.global-cta",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

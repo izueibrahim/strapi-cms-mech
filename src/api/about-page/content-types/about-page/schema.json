@@ -1,0 +1,31 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_pages",
+  "info": {
+    "singularName": "about-page",
+    "pluralName": "about-pages",
+    "displayName": "about-page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "headline": {
+      "type": "string"
+    },
+    "subheadline": {
+      "type": "text"
+    },
+    "tag": {
+      "type": "component",
+      "component": "global.global-tag",
+      "repeatable": true
+    },
+    "director": {
+      "type": "component",
+      "component": "global.global-person",
+      "repeatable": true
+    }
+  }
+}

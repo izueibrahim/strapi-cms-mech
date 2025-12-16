@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_global_global_ctas",
+  "info": {
+    "displayName": "global.cta"
+  },
+  "options": {},
+  "attributes": {
+    "href": {
+      "type": "string"
+    },
+    "style": {
+      "type": "enumeration",
+      "enum": [
+        "primary",
+        "secondary",
+        "link"
+      ]
+    }
+  },
+  "config": {}
+}

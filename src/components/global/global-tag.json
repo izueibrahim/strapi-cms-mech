@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_global_global_tags",
+  "info": {
+    "displayName": "global.tag"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "text"
+    },
+    "kind": {
+      "type": "enumeration",
+      "enum": [
+        "Data",
+        "Creative",
+        "Technology ",
+        "Marketing"
+      ]
+    }
+  },
+  "config": {}
+}

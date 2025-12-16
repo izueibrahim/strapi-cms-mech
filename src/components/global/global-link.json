@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_global_global_links",
+  "info": {
+    "displayName": "global.link"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "newTab": {
+      "type": "boolean"
+    }
+  },
+  "config": {}
+}

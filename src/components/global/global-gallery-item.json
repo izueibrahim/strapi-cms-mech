@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_global_global_gallery_items",
+  "info": {
+    "displayName": "global.galleryItem"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "caption": {
+      "type": "text"
+    },
+    "tags": {
+      "type": "component",
+      "component": "global.global-tag",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

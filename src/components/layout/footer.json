@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_layout_footers",
+  "info": {
+    "displayName": "Footer"
+  },
+  "options": {},
+  "attributes": {
+    "logo": {
+      "type": "component",
+      "component": "global.global-logo-link",
+      "repeatable": false
+    },
+    "text": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

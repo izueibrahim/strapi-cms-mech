@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_global_global_stats",
+  "info": {
+    "displayName": "global.stat"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "value": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_single_services_cards",
+  "info": {
+    "displayName": "services.card"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "service": {
+      "type": "string"
+    },
+    "details": {
+      "type": "blocks"
+    },
+    "services_mech_collection": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::services-collection.services-collection"
+    }
+  },
+  "config": {}
+}

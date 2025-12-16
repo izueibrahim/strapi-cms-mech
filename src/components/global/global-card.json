@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_global_global_cards",
+  "info": {
+    "displayName": "global.card"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "service": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "text"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "cta": {
+      "type": "component",
+      "component": "global.global-cta",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}
